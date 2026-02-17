@@ -1,35 +1,3 @@
-// import QtQuick
-// import QuickShell
-
-// import qs.Commons
-// import qs.Services.UI
-
-// Item {
-//   property var pluginApi: null
-//   property string level: "-"
-
-//   IpcHandler {
-//     target: "plugin:scyrox"
-
-//     Process {
-//       id: scyroxBatteryProcess
-//       command: ["/home/metkm/.config/noctalia/plugins/scyrox-cli", "--battery-level"]
-//       running: true
-      
-//       stdout: StdioCollector {
-//         onStreamFinished: root.level = "test"
-//       }
-//     }
-
-//     Timer {
-//       interval: 1000
-//       running: true
-//       repeat: true
-//       onTriggered: scyroxBatteryProcess.running = true
-//     }
-//   }
-// }
-
 import QtQuick
 import QtQuick.Layouts
 
