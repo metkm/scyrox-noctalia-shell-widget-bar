@@ -30,7 +30,7 @@ Item {
   }
 
   Timer {
-    interval: 1000
+    interval: 3600000
     running: true
     repeat: true
     onTriggered: scyroxBatteryProcess.running = true
