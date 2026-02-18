@@ -74,7 +74,7 @@ Item {
       cursorShape: Qt.PointingHandCursor
 
       onClicked: {
-        mainInstance.scyroxBatteryProcess.running = true
+        mainInstance.reRunProcess()
       }
     }
   }

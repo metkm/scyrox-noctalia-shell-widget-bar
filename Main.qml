@@ -20,12 +20,14 @@ Item {
   property string section: ""
 
   Process {
-    id: scyroxBatteryProcess
+    id: process
     command: ["/home/metkm/.config/noctalia/plugins/scyrox/scyrox-cli", "--battery-level"]
     running: true
     
     stdout: StdioCollector {
-      onStreamFinished: root.level = text.trim()
+      onStreamFinished: {
+        root.level = text.trim()
+      }
     }
   }
 
@@ -33,10 +35,14 @@ Item {
     interval: 3600000
     running: true
     repeat: true
-    onTriggered: scyroxBatteryProcess.running = true
+    onTriggered: process.running = true
   }
 
   Component.onCompleted: {
-    scyroxBatteryProcess.running = true
+    process.running = true
+  }
+
+  function reRunProcess() {
+    process.running = true
   }
 }
